@@ -1,0 +1,2 @@
+# Curser
+Curser AI
